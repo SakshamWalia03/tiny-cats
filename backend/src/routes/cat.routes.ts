@@ -10,7 +10,7 @@ import {
 const router = express.Router();
 
 router.post("/create", createCatController);
-router.get("/recommend", recommendController)
+router.post("/recommend", recommendController)
 router.get("/search/all", searchCatController);
 router.get("/", getAllCatsController);
 router.get("/:id", getSingleCatController);
